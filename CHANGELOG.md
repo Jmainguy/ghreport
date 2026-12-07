@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.0.6](https://github.com/Jmainguy/ghreport/compare/v1.0.5...v1.0.6) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** update Go module dependencies ([30c054e](https://github.com/Jmainguy/ghreport/commit/30c054ee6eb8b1743d53ca1b212c62d971f2b029))
+* **deps:** update module golang.org/x/oauth2 to v0.37.0 ([#87](https://github.com/Jmainguy/ghreport/issues/87)) ([b160e1e](https://github.com/Jmainguy/ghreport/commit/b160e1edffe22713fee2c6c41c49928c88574a34))
+* **deps:** update module golang.org/x/oauth2 to v0.38.0 ([#89](https://github.com/Jmainguy/ghreport/issues/89)) ([886e733](https://github.com/Jmainguy/ghreport/commit/886e73343bd4ebc5fe23428e7e41aabc9940f066))
+
 ## [1.0.5](https://github.com/Jmainguy/ghreport/compare/v1.0.4...v1.0.5) (2026-08-25)
 
 
