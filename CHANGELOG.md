@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.7](https://github.com/Jmainguy/ghreport/compare/v1.0.6...v1.0.7) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** use shared Go workflows v2.1.2 ([110d661](https://github.com/Jmainguy/ghreport/commit/110d66104884cbada29af23289fa03e4ab72a165))
+
 ## [1.0.6](https://github.com/Jmainguy/ghreport/compare/v1.0.5...v1.0.6) (2026-12-07)
 
 
